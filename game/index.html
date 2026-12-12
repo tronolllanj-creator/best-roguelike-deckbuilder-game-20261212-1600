@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ember Ledger — Cards Against the Deep</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #0a1622;
+            color: #c0d0e0;
+            font-family: monospace, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            overflow: hidden;
+        }
+        canvas {
+            display: block;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+            background-color: #050d14;
+        }
+        #status {
+            margin-top: 10px;
+            font-size: 14px;
+            letter-spacing: 1px;
+            height: 20px;
+        }
+    </style>
+</head>
+<body>
+    <canvas id="game" width="1280" height="720" aria-label="Ember Ledger deckbuilder game"></canvas>
+    <div id="status">Loading Ember Ledger...</div>
+    <script type="module" src="./src/main.js"></script>
+</body>
+</html>
